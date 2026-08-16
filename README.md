@@ -1,4 +1,5 @@
 
+
 <a target="_blank" href="https://carbonfootprintcalculator.streamlit.app/"><img src="https://github.com/mesutdmn/Carbon-Footprint-Calculator-App/assets/72805471/9223a800-b63b-4798-8973-ba5697afa88e"></img></a>
 
 ## 🌳About Carbon Footprint Calculator Project🌳
@@ -56,6 +57,8 @@ This will display your Monthly Carbon Footprint as an image, as shown here:
 
 ![image](https://github.com/mesutdmn/Carbon-Footprint-Calculator-App/assets/72805471/c8368830-0c99-495e-b7a4-2c35b1910fa3)
 
+It also shows the estimated number of trees needed each month to offset that footprint.
+
 If you wish to offset your carbon footprint, you can proceed by donating trees to a reforestation charity in Turkey, as depicted in the following image:
 
 ![image](https://github.com/mesutdmn/Carbon-Footprint-Calculator-App/assets/72805471/d582a3a0-8c76-438c-bff3-3e0f33c99141)
@@ -98,4 +101,3 @@ If you wish to offset your carbon footprint, you can proceed by donating trees t
 ## 📺Project Presentation
 
 https://github.com/mesutdmn/Carbon-Footprint-Calculator-App/assets/72805471/657285e0-eded-4296-8937-fd2d22f7aeef
-
